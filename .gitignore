@@ -1,0 +1,20 @@
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Uploaded runtime files
+uploads/*
+!uploads/.gitkeep
+
+# Auto-downloaded base YOLO weights (auto-fetched on first run)
+yolov8n.pt
+
+# Exclude synopsis containing personal phone numbers / emails
+Project Synopsis*.docx
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+# Step 4 — AI Detection & OCR Dependencies (Python 3.14 wheels verified)
+opencv-python-headless>=4.9.0
+torch>=2.2.0
+torchvision>=0.17.0
+ultralytics>=8.2.0
+easyocr>=1.7.1
