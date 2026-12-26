@@ -1,6 +1,13 @@
-# Part 1 — UI & Core Prototype Dependencies (Steps 2 & 3)
+# Combined UI + AI dependencies for cloud deployment (CPU-only PyTorch keeps image small)
+--extra-index-url https://download.pytorch.org/whl/cpu
+
 streamlit>=1.36.0
 pillow>=10.0.0
 numpy>=1.26.0
 pandas>=2.0.0
 rapidfuzz>=3.9.0
+opencv-python-headless>=4.9.0
+torch>=2.2.0
+torchvision>=0.17.0
+ultralytics>=8.2.0
+easyocr>=1.7.1
